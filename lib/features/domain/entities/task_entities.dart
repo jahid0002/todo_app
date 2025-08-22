@@ -1,0 +1,14 @@
+// lib/src/features/todo/domain/entities/task.dart
+class Task {
+  final String id;
+  final String title;
+  final String description;
+  final bool isCompleted;
+
+  const Task({
+    required this.id,
+    required this.title,
+    required this.description,
+    required this.isCompleted,
+  });
+}
